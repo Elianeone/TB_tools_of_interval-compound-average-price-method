@@ -1,0 +1,326 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #34495e;
+    margin: 20px 0 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #3498db;
+}
+
+h3 {
+    color: #7f8c8d;
+    margin: 15px 0 10px;
+}
+
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+}
+
+/* 系数设置区域 */
+.coefficient-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.coefficient-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.coefficient-item label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.coefficient-item input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* 输入控制区域 */
+.input-controls {
+    margin-bottom: 15px;
+}
+
+.input-controls button {
+    margin-right: 10px;
+    padding: 8px 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.input-controls button:hover {
+    background-color: #2980b9;
+}
+
+/* 表格样式 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+.nameInput, .priceInput {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.deleteRow {
+    padding: 4px 8px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.deleteRow:hover {
+    background-color: #c0392b;
+}
+
+/* 计算按钮 */
+.calculate-section {
+    text-align: center;
+    margin: 30px 0;
+}
+
+#calculateBtn {
+    padding: 12px 32px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#calculateBtn:hover {
+    background-color: #219a52;
+}
+
+/* 结果展示区域 */
+.intermediate-results {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.conclusion-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #e8f4f8;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+    border-left: 4px solid #3498db;
+}
+
+.conclusion-section h3 {
+    color: #2980b9;
+    margin-top: 0;
+}
+
+.result-item {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.result-item .label {
+    width: 120px;
+    font-weight: 500;
+}
+
+.result-item .value {
+    font-weight: 600;
+    color: #27ae60;
+}
+
+.detailed-results {
+    margin-top: 20px;
+}
+
+.result-controls {
+    margin-bottom: 15px;
+}
+
+.result-controls button {
+    margin-right: 10px;
+    padding: 6px 12px;
+    background-color: #95a5a6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.result-controls button:hover {
+    background-color: #7f8c8d;
+}
+
+/* 多情景模拟区域 */
+.scenario-controls {
+    margin-bottom: 15px;
+}
+
+.scenario-controls label {
+    margin-right: 10px;
+    font-weight: 500;
+}
+
+.scenario-controls input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 200px;
+    margin-right: 10px;
+}
+
+.scenario-controls button {
+    padding: 8px 16px;
+    background-color: #8e44ad;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.scenario-controls button:hover {
+    background-color: #7d3c98;
+}
+
+.scenario-tabs {
+    display: flex;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.scenario-tab {
+    padding: 8px 16px;
+    background-color: #f1f1f1;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    margin-right: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.scenario-tab.active {
+    background-color: #3498db;
+    color: white;
+    border-color: #3498db;
+}
+
+.scenario-content {
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 0 0 4px 4px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+    
+    .coefficient-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .input-controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .input-controls button {
+        margin-right: 0;
+    }
+    
+    table {
+        font-size: 14px;
+    }
+    
+    th, td {
+        padding: 8px;
+    }
+}
+
+/* 错误提示样式 */
+.error {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* 成功提示样式 */
+.success {
+    color: #27ae60;
+    font-size: 12px;
+    margin-top: 5px;
+}
